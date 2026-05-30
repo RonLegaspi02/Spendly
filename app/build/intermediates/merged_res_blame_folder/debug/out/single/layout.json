@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/activity_welcome.xml",
+        "source": "com.spendly.app-main-38:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/activity_weekly_report.xml",
+        "source": "com.spendly.app-main-38:/layout/activity_weekly_report.xml"
+    },
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/activity_dashboard.xml",
+        "source": "com.spendly.app-main-38:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/activity_add_expense.xml",
+        "source": "com.spendly.app-main-38:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/item_expense.xml",
+        "source": "com.spendly.app-main-38:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.spendly.app-mergeDebugResources-35:/layout/item_category_breakdown.xml",
+        "source": "com.spendly.app-main-38:/layout/item_category_breakdown.xml"
+    }
+]

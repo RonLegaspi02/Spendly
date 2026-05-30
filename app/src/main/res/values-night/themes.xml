@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Spendly" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/spendly_blue</item>
+        <item name="colorPrimaryVariant">@color/spendly_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/spendly_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">#2B5FD9</item>
+    </style>
+</resources>

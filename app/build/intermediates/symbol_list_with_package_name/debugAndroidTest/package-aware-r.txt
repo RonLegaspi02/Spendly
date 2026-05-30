@@ -1,0 +1,3 @@
+com.spendly.app.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
